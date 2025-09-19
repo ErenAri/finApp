@@ -1,0 +1,12 @@
+name: finapp
+title: finapp
+username: erenari
+account: erenari
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15505376
+bundleId: 10927234
+url: https://erenari.shinyapps.io/finapp/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
