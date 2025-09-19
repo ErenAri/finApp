@@ -6,6 +6,10 @@ An opinionated Shiny dashboard for exploring equities and indexes, overlaying te
 
 https://erenari.shinyapps.io/finapp/
 
+-Medium Article
+
+https://medium.com/@erenari27/finapp-financial-analysis-dashboard-82f0de5b7277
+
 - Key Features
 
 Symbol catalog (US focus): Curated set of major S&P 500 / NASDAQ tickers and popular indexes (e.g., SPY, QQQ, DIA).
