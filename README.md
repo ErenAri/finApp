@@ -1,8 +1,10 @@
-*finApp* 
+*finApp*
 
 An opinionated Shiny dashboard for exploring equities and indexes, overlaying technical indicators, and running quick time-series forecasts — all in a clean bs4Dash UI with interactive plotly charts.
 
-Built for fast, no-friction analysis: pick a symbol, visualize price/volume, toggle indicators, compare multiple tickers, and generate baseline forecasts — without leaving the browser.
+-Live Demo
+
+https://erenari.shinyapps.io/finapp/
 
 - Key Features
 
